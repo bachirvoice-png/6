@@ -1,0 +1,46 @@
+{
+  "bot-account": {
+    "username": "bototo",
+    "password": "",
+    "type": "mojang"
+  },
+
+  "server": {
+    "ip": "serverF5.aternos.me",
+    "port": 36688 ,
+    "version": "1.12.1"
+  },
+
+  "position": {
+    "enabled": false,
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+
+  "utils": {
+    "auto-auth": {
+      "enabled": true,
+      "password": "" 
+    }, 
+
+    "anti-afk": {
+      "enabled": false,
+      "sneak": false
+    },
+
+    "chat-messages": {
+      "enabled": true,
+      "repeat": true,
+      "repeat-delay": 300,
+
+      "messages": [
+        "l3ziiiiiiiiiiiize"
+      ]
+    },
+
+    "chat-log": false,
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 5000
+  }
+}
